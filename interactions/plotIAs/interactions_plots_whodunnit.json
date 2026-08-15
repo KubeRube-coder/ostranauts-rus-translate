@@ -4922,7 +4922,7 @@
   },
   {
     "strName": "Plot_Whodunnit_ReportMurderToOKLGLEODeadManager",
-    "strTitle": "Каменный холод",
+    "strTitle": "Холодный",
     "strDesc": "[us] вежлив и холодно профессионально принимает доклад [them-pos] о убийстве [3rd]. Это серьёзное дело. [us-subj] передаёт компанию-финансированную награду за информацию.\nЗакройте расследование через дело.",
     "strActionGroup": "Talk",
     "bIgnoreFeelings": true,

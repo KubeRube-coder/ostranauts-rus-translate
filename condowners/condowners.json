@@ -17225,9 +17225,9 @@
   },
   {
     "strName": "ItmKioskVORBScrap01",
-    "strNameShort": "Kiosk: Scrap",
-    "strDesc": "Киоск, управляемый компанией Venus Reclamation Corp, позволяющий грузовикам покупать и продавать любые снятые материалы и товары.\n\nНа Венере всегда существует спрос на корпусные части, отходы, заменяемые компоненты, использованные грузовые модули и любые другие вещи, которые может снять посетивший корабль.",
-    "strNameFriendly": "VORB Scrap Kiosk",
+    "strNameShort": "Киоск: металлолом",
+    "strDesc": "Киоск, управляемый компанией Venus Reclamation Corp, позволяющий перевозчикам покупать и продавать любые обломки и товары.\n\nНа Венере всегда есть постоянный спрос на детали корпуса, металлолом, запасные части, бывшие в употреблении грузовые контейнеры и все остальное, что может предложить прибывающее судно.",
+    "strNameFriendly": "Приём металлолома VORB",
     "strItemDef": "ItmKioskVORBScrap01",
     "strType": "Item",
     "strLoot": null,
@@ -17272,8 +17272,8 @@
   },
   {
     "strName": "ItmKioskSupplies01",
-    "strNameShort": "Kiosk: Supplies",
-    "strNameFriendly": "Supply Kiosk",
+    "strNameShort": "Киоск: Снабжение",
+    "strNameFriendly": "Киоск снабжения",
     "strDesc": "Киоск, управляемый корпорацией Ayotimiwa, предлагающий широкий ассортимент мелких необходимостей, чтобы повысить продуктивность корабельных разборок и посетителей. Предлагаются инструменты для обслуживания, продовольствие, тележки для грузов, заменяемые космические костюмы, ремонтные пластины, одежда и другие базовые вещи для труда и выживания.",
     "strItemDef": "ItmKioskSupplies01",
     "strType": "Item",
@@ -17319,9 +17319,9 @@
   },
   {
     "strName": "ItmKioskSupplies02",
-    "strNameShort": "Kiosk: Scrap",
-    "strDesc": "Киоск, управляемый корпорацией Ayotimi, позволяющий разборщикам кораблей покупать и продавать любые низкокачественные отходы и товары.\n\nОсторожные сборщики могут найти стабильный запас корпусных сегментов от различных производителей, поставляемых ежедневно, а также отходы металлов, специальные заменяемые компоненты и сами винты и болты, используемые в работе кораблей.\n\nДля продажи высококачественных компонентов посетите киоск с лицензированием рядом.",
-    "strNameFriendly": "OKLG Scrap Kiosk",
+    "strNameShort": "Киоск: металлолом",
+    "strDesc": "Киоск, управляемый корпорацией Ayotimiwa Corp., позволяющий разборщикам кораблей покупать и продавать любой металлолом и товар.\n\nВнимательные сборщики могут найти стабильный запас корпусных сегментов от различных производителей, поставляемых ежедневно, а также металлолом, специализированные запасные части и сами болты и гайки для судостроения.\n\nДля продажи дорогостоящих деталей посетите расположенный неподалеку киоск по продаже лицензий.",
+    "strNameFriendly": "Приём металлолома OKLG",
     "strItemDef": "ItmKioskSupplies02",
     "strType": "Item",
     "strLoot": null,
@@ -17366,9 +17366,9 @@
   },
   {
     "strName": "ItmKioskSupplies03",
-    "strNameShort": "Kiosk: Licensed",
-    "strNameFriendly": "OKLG Официально лицензированный склад-кассета",
-    "strDesc": "Владеется и эксплуатируется корпорацией Айотимиwa. В этом киоске можно продать высокозначимый сальваж, полученный в локальной зоне. Требуется временная лицензия, которую также можно приобрести в этом киоске.",
+    "strNameShort": "Киоск: Лицензия",
+    "strNameFriendly": "Киоск лицензированных поставок OKLG",
+    "strDesc": "Этот киоск, принадлежащий и управляемый корпорацией Ayotimiwa, покупает ценные отходы, полученные в космосе. Для работы требуется временная лицензия, которую также можно приобрести в этом киоске.",
     "strItemDef": "ItmKioskSupplies03",
     "strType": "Item",
     "strLoot": null,
@@ -22322,7 +22322,7 @@
   },
   {
     "strName": "ItmPlanter01",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Подсвеченный горшок",
     "strItemDef": "ItmPlanter01",
     "strType": "Item",
@@ -22358,7 +22358,7 @@
   },
   {
     "strName": "ItmPlanter1x101",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Горшок для суккулентов",
     "strItemDef": "ItmPlanter1x101",
     "strType": "Item",
@@ -22394,7 +22394,7 @@
   },
   {
     "strName": "ItmPlanter2x101",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Горшок для бонсай",
     "strItemDef": "ItmPlanter2x101",
     "strType": "Item",
@@ -22430,7 +22430,7 @@
   },
   {
     "strName": "ItmPlanter2x201",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Горшок для агавы",
     "strItemDef": "ItmPlanter2x201",
     "strType": "Item",
@@ -22466,7 +22466,7 @@
   },
   {
     "strName": "ItmPlanter2x202",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Горшок для монстеры",
     "strItemDef": "ItmPlanter2x202",
     "strType": "Item",
@@ -22502,7 +22502,7 @@
   },
   {
     "strName": "ItmPlanter3x101",
-    "strNameShort": "Planter",
+    "strNameShort": "Цветочный горшок",
     "strNameFriendly": "Горшок для живой изгороди",
     "strItemDef": "ItmPlanter3x101",
     "strType": "Item",
@@ -23812,9 +23812,9 @@
   },
   {
     "strName": "ItmStorageBin1x101",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin1x101",
-    "strNameFriendly": "Шкаф-ящик",
+    "strNameFriendly": "Перегородочный ящик",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -23854,9 +23854,9 @@
   },
   {
     "strName": "ItmStorageBin1x101Loose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin1x101Loose",
-    "strNameFriendly": "Шкаф-ящик (нестабильный)",
+    "strNameFriendly": "Перегородочный ящик (плохо закреплён)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -23896,9 +23896,9 @@
   },
   {
     "strName": "ItmStorageBin1x101Dmg",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin1x101Dmg",
-    "strNameFriendly": "Контейнер на перегородке (повреждён)",
+    "strNameFriendly": "Перегородочный ящик (повреждён)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -23941,9 +23941,9 @@
   },
   {
     "strName": "ItmStorageBin1x101DmgLoose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin1x101DmgLoose",
-    "strNameFriendly": "Контейнер на перегородке (неплотно закреплён, повреждён)",
+    "strNameFriendly": "Перегородочный ящик (плохо закреплён, повреждён)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -23985,9 +23985,9 @@
   },
   {
     "strName": "ItmStorageBin2x101",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x101",
-    "strNameFriendly": "Блок-бак 2x",
+    "strNameFriendly": "Перегородочный ящик 2x",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24027,9 +24027,9 @@
   },
   {
     "strName": "ItmStorageBin2x101Loose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x101Loose",
-    "strNameFriendly": "Блок-бак 2x (свободный)",
+    "strNameFriendly": "Перегородочный ящик 2x (плохо закреплён)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24069,9 +24069,9 @@
   },
   {
     "strName": "ItmStorageBin2x101Dmg",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x101Dmg",
-    "strNameFriendly": "Блок-бак 2x (повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 2x (повреждённый)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24114,9 +24114,9 @@
   },
   {
     "strName": "ItmStorageBin2x101DmgLoose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x101DmgLoose",
-    "strNameFriendly": "Блок-бак 2x (свободный, повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 2x (плохо закреплён, повреждённый)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24158,9 +24158,9 @@
   },
   {
     "strName": "ItmStorageBin2x104",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x104",
-    "strNameFriendly": "Блок-бак 2x",
+    "strNameFriendly": "Перегородочный ящик 2x 2x",
     "strDesc": "Серия бункеров «Reserve» Ракова не имеет такой вместительности, как свободные стойки, но они складываются, что делает их премиум-решением для переполненных кораблей.",
     "strType": "Item",
     "aInteractions": [
@@ -24202,9 +24202,9 @@
   },
   {
     "strName": "ItmStorageBin2x104Loose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x104Loose",
-    "strNameFriendly": "Блок-бак 2x (свободный)",
+    "strNameFriendly": "Перегородочный ящик 2x (плохо закреплён)",
     "strDesc": "Серия бункеров «Reserve» Ракова не имеет такой вместительности, как свободные стойки, но они складываются, что делает их премиум-решением для переполненных кораблей.",
     "strType": "Item",
     "aInteractions": [
@@ -24247,9 +24247,9 @@
   },
   {
     "strName": "ItmStorageBin2x104Dmg",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x104Dmg",
-    "strNameFriendly": "Блок-бак 2x (повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 2x (повреждённый)",
     "strDesc": "Серия бункеров «Reserve» Ракова не имеет такой вместительности, как свободные стойки, но они складываются, что делает их премиум-решением для переполненных кораблей.",
     "strType": "Item",
     "aInteractions": [
@@ -24294,9 +24294,9 @@
   },
   {
     "strName": "ItmStorageBin2x104DmgLoose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin2x104DmgLoose",
-    "strNameFriendly": "Блок-бак 2x (свободный, повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 2x (плохо закреплён)",
     "strDesc": "Серия бункеров «Reserve» Ракова не имеет такой вместительности, как свободные стойки, но они складываются, что делает их премиум-решением для переполненных кораблей.",
     "strType": "Item",
     "aInteractions": [
@@ -24341,9 +24341,9 @@
   },
   {
     "strName": "ItmStorageBin3x101",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin3x101",
-    "strNameFriendly": "Блок-бак 3x",
+    "strNameFriendly": "Перегородочный ящик 3x",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24384,9 +24384,9 @@
   },
   {
     "strName": "ItmStorageBin3x101Loose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin3x101Loose",
-    "strNameFriendly": "Блок-бак 3x (свободный)",
+    "strNameFriendly": "Перегородочный ящик 3x (плохо закреплён)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24427,9 +24427,9 @@
   },
   {
     "strName": "ItmStorageBin3x101Dmg",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin3x101Dmg",
-    "strNameFriendly": "Блок-бак 3x (повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 3x (повреждённый)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -24473,9 +24473,9 @@
   },
   {
     "strName": "ItmStorageBin3x101DmgLoose",
-    "strNameShort": "Бин",
+    "strNameShort": "Ящик",
     "strItemDef": "ItmStorageBin3x101DmgLoose",
-    "strNameFriendly": "Булкхед Бин 3x (Свободный, Повреждённый)",
+    "strNameFriendly": "Перегородочный ящик 3x (плохо закреплён, Повреждённый)",
     "strDesc": "Серия «Ванили» Ракова по хранению в балках не так объёмна, как свободные варианты, но она компактна и отлично подходит для тесных корпусов.",
     "strType": "Item",
     "aInteractions": [
@@ -27129,7 +27129,7 @@
   {
     "strName": "ItmSink01Loose",
     "strNameShort": "Прибор для мытья",
-    "strNameFriendly": "Унит (свободная)",
+    "strNameFriendly": "Раковина (свободная)",
     "strDesc": "Компактный зеркальный узел с внутренним резервуаром на 6 л, позволяющий распределять воду в соответствующие контейнеры. Рекомендуется выбрасывать пустые единицы и покупать и устанавливать новую.",
     "strItemDef": "ItmSink01Loose",
     "strType": "Item",
@@ -27172,7 +27172,7 @@
   {
     "strName": "ItmSink01Starter",
     "strNameShort": "Прибор для мытья",
-    "strNameFriendly": "Унит (дом)",
+    "strNameFriendly": "Раковина (в комнате)",
     "strDesc": "Компактный зеркальный узел с внутренним резервуаром на 6 л, позволяющий распределять воду в соответствующие контейнеры. Рекомендуется выбрасывать пустые единицы и покупать и устанавливать новую.",
     "strItemDef": "ItmSink01",
     "strType": "Item",

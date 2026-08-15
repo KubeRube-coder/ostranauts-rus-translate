@@ -1,8 +1,8 @@
 [
   {
     "strName": "MarkAsScrap",
-    "strTitle": "Отметить как отход",
-    "strDesc": "[us] отмечает их как отход.",
+    "strTitle": "Отметить как мусор",
+    "strDesc": "[us] отмечает их как мусор.",
     "strActionGroup": "Use",
     "strTargetPoint": "use",
     "fTargetPointRange": 1,
@@ -23,8 +23,8 @@
   },
   {
     "strName": "MarkAsNotScrap",
-    "strTitle": "Отменить отметку как отход",
-    "strDesc": "[us] отменяет отметку их как отход.",
+    "strTitle": "Отменить отметку как мусор",
+    "strDesc": "[us] отменяет отметку их как мусор.",
     "strActionGroup": "Use",
     "strTargetPoint": "use",
     "fTargetPointRange": 1,

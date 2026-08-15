@@ -1575,7 +1575,7 @@
   },
   {
     "strName": "ItmSink01Station",
-    "strNameFriendly": "Station Sink",
+    "strNameFriendly": "Станционная раковина",
     "strImg": "ItmSink01",
     "strImgNorm": "ItmSink01n",
     "strPortraitImg": "ItmSink01",
@@ -1588,7 +1588,7 @@
   },
   {
     "strName": "ItmSwitch01OffTutorial",
-    "strNameFriendly": "Power Switch: Dorm (Off)",
+    "strNameFriendly": "Переключатель: Спальня (выкл)",
     "strImg": "ItmSwitch01Off",
     "strImgNorm": "ItmSwitch01Offn",
     "strPortraitImg": "ItmSwitch01Off",
@@ -1598,7 +1598,7 @@
   },
   {
     "strName": "ItmTable01Reserved",
-    "strNameFriendly": "Bar Table (Reserved)",
+    "strNameFriendly": "Барный столик (зарезервирован)",
     "strImg": "ItmTable01",
     "strImgNorm": "ItmTable01n",
     "strPortraitImg": "ItmTable01",
@@ -1609,7 +1609,7 @@
   {
     "strName": "LiquidBloodMeat",
     "strNameShort": "Chunky Blood",
-    "strNameFriendly": "Chunky Blood",
+    "strNameFriendly": "Густая кровь",
     "strDesc": "Кровь с кусочками розового цвета, более темная и вязкая текстура, с некоторыми щетинами, возвышающимися из неё. Почти можно почувствовать медь, когда она рядом.",
     "strImg": "tiles/Meat01/ItmLiquidBloodMeat",
     "strPortraitImg": "tiles/Meat01/ItmLiquidBloodMeat",
@@ -1684,7 +1684,7 @@
   },
   {
     "strName": "SysLootSpawnerEngineering",
-    "strNameFriendly": "ЛутСпавнер: Инженерные",
+    "strNameFriendly": "LootSpawner: Engineering",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1697,7 +1697,7 @@
   },
   {
     "strName": "SysLootSpawnerAmmoMassThrower01",
-    "strNameFriendly": "ЛутСпавнер: Оружие Массовый Бросок01",
+    "strNameFriendly": "LootSpawner: Ammo MassThrower01",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1710,7 +1710,7 @@
   },
   {
     "strName": "SysLootSpawnerAmmoMassThrower02",
-    "strNameFriendly": "ЛутСпавнер: Оружие Массовый Бросок02",
+    "strNameFriendly": "LootSpawner: Ammo MassThrower02",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1723,7 +1723,7 @@
   },
   {
     "strName": "SysLootSpawnerAmmoMassThrower03",
-    "strNameFriendly": "ЛутСпавнер: Оружие Массовый Бросок03",
+    "strNameFriendly": "LootSpawner: Ammo MassThrower03",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1775,7 +1775,7 @@
   },
   {
     "strName": "SysLootSpawnerAmmoPDC",
-    "strNameFriendly": "ЛутСпавнер: Оружие ПДК",
+    "strNameFriendly": "LootSpawner: Ammo PDC",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1788,7 +1788,7 @@
   },
   {
     "strName": "SysLootSpawnerAirlock",
-    "strNameFriendly": "ЛутСпавнер: Воздушный Ключ",
+    "strNameFriendly": "LootSpawner: Airlock",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1801,7 +1801,7 @@
   },
   {
     "strName": "SysLootSpawnerBulkCargo",
-    "strNameFriendly": "ЛутСпавнер: Общий Груз",
+    "strNameFriendly": "LootSpawner: Bulk Cargo",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1827,7 +1827,7 @@
   },
   {
     "strName": "SysLootSpawnerRandomWall",
-    "strNameFriendly": "ЛутСпавнер: Случайная Стена",
+    "strNameFriendly": "LootSpawner: Random Wall",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1853,7 +1853,7 @@
   },
   {
     "strName": "SysLootSpawnerBoarding",
-    "strNameFriendly": "ЛутСпавнер: Пограничный",
+    "strNameFriendly": "LootSpawner: Boarding",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
@@ -1866,7 +1866,7 @@
   },
   {
     "strName": "SysLootSpawnerNotBoarding",
-    "strNameFriendly": "ЛутСпавнер: Не Пограничный",
+    "strNameFriendly": "LootSpawner: NotBoarding",
     "strImg": "IcoLoot",
     "strImgNorm": "blank",
     "strPortraitImg": "blank",
